@@ -1,3 +1,9 @@
+<!-- bapplington-live-run:start -->
+## Bapplington shadPS4 fork
+
+For NBA Live 19 community play, see the [Live Run server setup](https://github.com/Bapplington/nba19-online-servidor/tree/live-run-tested-sync). The tested 2.4 setup uses the NBA-specific shadPS4 build. This fork retains the upstream emulator documentation below. Native Windows work is tracked in the [NBA Live 19 Native fork](https://github.com/Bapplington/NBA-LIVE-19-PS4-PORT-WINDOWS).
+<!-- bapplington-live-run:end -->
+
 <!--
 SPDX-FileCopyrightText: 2026 shadPS4 Emulator Project
 SPDX-License-Identifier: GPL-2.0-or-later
